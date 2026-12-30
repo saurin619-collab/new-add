@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Swing desk</title>
+<meta name="claude:search" content="A paper trading app for Indian shares that follows a swing trading plan. It reads the market level, scans NSE stocks for breakout setups, buys and sells on paper with Zerodha prices, and shows positions, a watchlist, closed trades, a backtest and the rules. Dark navy page with a colour-coded market chart. Also known as a swing trading dashboard or stock screener.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;700&display=swap">
+<style>
+:root{--bg:#0b1433;--panel:#142052;--line:#2b3a78;--ink:#f3f5ff;--dim:#b3bde6;--blue:#8da2ff;--teal:#4fc1c6;--yellow:#f7e463;--red:#ff7a61}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color-scheme:dark;background:var(--bg);color:var(--ink);font:16px/1.5 "Red Hat Text",system-ui,sans-serif;overflow-x:clip;font-variant-numeric:tabular-nums}
+.w{max-width:1240px;margin:auto;padding:0 20px}h1,h2,h3,.big{font-family:"Red Hat Display",system-ui,sans-serif;font-weight:800;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,5.4vw,52px);max-width:16ch}h2{font-size:26px;margin:40px 0 14px}h3{font-size:18px}
+p{max-width:68ch;margin:8px 0}.dim{color:var(--dim)}.up{color:var(--teal)}.down{color:var(--red)}
+nav{border-bottom:1px solid var(--line)}nav .w{display:flex;gap:4px;overflow-x:auto;align-items:center}
+nav a{flex:none;color:var(--dim);text-decoration:none;padding:12px 12px;min-height:44px;border-bottom:3px solid transparent}nav a.on{color:var(--ink);border-color:var(--yellow);font-weight:700}
+nav b{font:800 18px "Red Hat Display",system-ui;margin-right:12px;flex:none}
+#field{background:#101b46;padding-top:26px}.cols{display:flex;align-items:flex-end;gap:3px;height:190px;margin-top:20px}
+.cols i{flex:1;display:block}.ends{display:flex;justify-content:space-between;gap:12px;font-size:14px;padding:8px 0 14px;color:var(--dim)}
+.figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;padding:24px 0;border-bottom:1px solid var(--line)}.big{font-size:clamp(22px,3vw,34px)}.figs span{color:var(--dim);font-size:14px;display:block}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding:16px 0}.bar p{margin:0;max-width:none;flex:1 1 280px;font-size:14px}
+button{font:700 15px "Red Hat Text",system-ui;color:var(--ink);background:var(--panel);border:1px solid var(--blue);border-radius:6px;min-height:44px;padding:8px 16px;cursor:pointer}button:disabled{opacity:.5;cursor:default}button.main{background:var(--yellow);color:#0b1433;border-color:var(--yellow)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:15px}th{text-align:left;color:var(--dim);font-weight:500;font-size:14px}th,td{padding:10px 14px 10px 0;border-bottom:1px solid var(--line);vertical-align:top}td.n,th.n{text-align:right}.name{font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{background:var(--panel);border-radius:8px;padding:16px}.card svg{width:100%;height:96px;display:block;margin:10px 0}.card dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0;font-size:14px}dt{color:var(--dim);font-size:13px}dd{margin:0;font-weight:700}
+.card header{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
+.msg{background:var(--panel);border-radius:8px;padding:14px 16px;margin:16px 0}.msg.bad{background:#5a1f25}
+#chart,#eqc{width:100%;height:300px;display:block}section[hidden]{display:none}footer{padding:40px 0;color:var(--dim);font-size:14px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.figs{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.grid{grid-template-columns:minmax(0,1fr)}.cols{height:140px}table{font-size:14px}.scroll .name{position:sticky;left:0;background:var(--bg)}}
+</style></head><body>
+<nav><div class="w"><b>Swing desk</b><a href="#today">Today</a><a href="#watchlist">Watchlist</a><a href="#trades">Trades</a><a href="#test">Test result</a><a href="#rules">Rules</a></div></nav>
+<main>
+<section id="v-today">
+ <div id="field"><div class="w"><h1 id="head">Reading the market</h1><p id="sub" class="dim">Loading your saved paper account.</p><div class="cols" id="cols"></div><div class="ends" id="ends"></div></div></div>
+ <div class="w"><div class="figs" id="figs"></div>
+ <div class="bar"><p id="status" class="dim" role="status">Starting</p><button id="b-refresh" class="main">Refresh</button><button id="b-scan">Scan again</button><button id="b-pause">Pause new buys</button></div>
+ <div id="err"></div><h2 id="h-orders">Buy orders for the next session</h2><div id="orders"></div><h2>Open positions</h2><div id="pos"></div></div>
+</section>
+<section id="v-watchlist" hidden><div class="w"><h2>Ready to trade</h2><p class="dim">Good setup, within 5% of the breakout line. Yellow is the line, red is the stop loss.</p><div class="grid" id="ready"></div><h2>Wait and watch</h2><p class="dim">Good setup, but still far from the line.</p><div id="focus"></div><h2>How the list was made</h2><p id="funnel"></p></div></section>
+<section id="v-trades" hidden><div class="w"><h2>Paper account value</h2><svg id="eqc" role="img" aria-label="Paper account value by session"></svg><h2>Closed trades</h2><div id="closed"></div><h2>Activity</h2><div id="log"></div><h2>Start over</h2><p class="dim">This clears every paper trade and goes back to ₹1,00,000.</p><button id="b-reset">Reset paper account</button></div></section>
+<section id="v-test" hidden><div class="w"><h2>These rules lost money on past data</h2><p id="t-lead"></p><svg id="chart" role="img" aria-label="Rules against the Smallcap 100 index"></svg><div id="t-stats"></div>
+<h2>Changing one rule did not fix it</h2><p>I checked each change on 2022 to 2024 first, then on 2025 and 2026. A change is only useful if it works in both. None did. These are the best-case results.</p><div id="t-var"></div>
+<h2>What this test leaves out</h2><ul><li>It uses today’s Nifty 500 list, so companies that fell out of the index are missing. That makes the past look better than it was.</li><li>It uses daily candles. When a candle touched both the breakout line and the stop, the order is unknown, so I ran it both ways. The two results are the range shown.</li><li>It does not skip quarterly results or rank by sector, because old dates were not available. The live app does both.</li><li>A trader’s judgement on which setup looks best is not in it.</li></ul></div></section>
+<section id="v-rules" hidden><div class="w"><h2>Your plan, as the app follows it</h2><div class="scroll" id="rules"></div><h2>What the app cannot do</h2><ul><li>It never places a real order. It only reads prices from Zerodha.</li><li>It works while this page is open. When you open it after a gap, it goes back and replays each missed session candle by candle.</li><li>Zerodha signs you out every morning. If prices stop, reconnect Zerodha in Claude’s connector settings and press Refresh.</li></ul></div></section>
+</main><footer><div class="w">Paper trading for learning. Not investment advice. Plan based on the @SwingNiveshak 2027 checklist.</div></footer>
+<script src="engine.js"></script><script src="app.js"></script></body></html>
