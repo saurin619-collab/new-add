@@ -62,7 +62,7 @@
     "src": "CNBC-TV18"
    },
    "CUPID": {
-    "t": "Fell to its limit on the day it entered futures and options, after more than tripling in 2026.",
+    "t": "Sank on the day it entered futures and options, after more than tripling in 2026.",
     "u": "https://economictimes.indiatimes.com/markets/stocks/news/rs-7650-cr-gone-cupid-shares-crash-15-after-fo-entry-is-the-200-rally-in-2026-over/articleshow/137159613.cms",
     "src": "Economic Times"
    },
@@ -110,6 +110,11 @@
     "t": "Volume jumped, but no immediate trigger was reported.",
     "u": "https://www.livemint.com/market/stock-market-news/gujarat-fluorochemicals-shares-jump-7-eye-biggest-single-day-gain-in-8-months-what-triggered-the-surge-11798620312399.html",
     "src": "Mint"
+   },
+   "STYLEBAAZA": {
+    "t": "Hit its 10% limit along with Cupid, which held more than a tenth of the company.",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-breaks-heart-why-tfci-baazar-style-retail-pc-jeweller-shares-crashed-up-to-20/articleshow/137161918.cms",
+    "src": "Economic Times"
    }
   }
  },
