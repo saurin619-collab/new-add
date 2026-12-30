@@ -198,6 +198,7 @@ def main():
     hh = pd.DataFrame(H).rolling(252, min_periods=200).max().shift(1).to_numpy(np.float32); ll = pd.DataFrame(L).rolling(252, min_periods=200).min().shift(1).to_numpy(np.float32)
     U = universe(days, X, V)
     first = 252 if a.full else 0; sel = [t for t in range(first, len(days)) if days[t] > start]
+    if not sel: print('no new session since', start, '(holiday, or NSE has not posted the file yet)'); return
     def stats(t, M, val=False):
         """Breadth counts of the companies in mask M on session t."""
         r = R[t][M]; ok = ~np.isnan(r); x = X[t][M]; n = int(M.sum()); o = dict(n=n, adv=int((r > 0.00005).sum()), dec=int((r < -0.00005).sum()), unc=int((ok & (np.abs(r) <= 0.00005)).sum()))
