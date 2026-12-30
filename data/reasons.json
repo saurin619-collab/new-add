@@ -1,0 +1,233 @@
+{
+ "days": {
+  "20261230": {
+   "title": "Why the market fell on 30 December",
+   "points": [
+    {
+     "h": "Nerves before the US Fed minutes",
+     "t": "Traders cut positions ahead of the Fed minutes. After December's hike to 4.00–4.25%, more US rate rises are being priced in.",
+     "src": [
+      [
+       "BusinessLine",
+       "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+      ],
+      [
+       "Moneycontrol",
+       "https://www.moneycontrol.com/news/business/markets/sensex-falls-450-pts-from-day-s-high-nifty-below-25-350-3-key-reasons-behind-market-paring-gains-14113579.html"
+      ]
+     ]
+    },
+    {
+     "h": "Late, broad selling in thin year-end trade",
+     "t": "The Nifty gave up an early gain and closed near the day's low. Reports describe basket selling by funds in a holiday-thinned market.",
+     "src": [
+      [
+       "BusinessLine",
+       "https://www.thehindubusinessline.com/markets/sensex-falls-636-points-nifty-slips-below-25100-as-late-selling-wipes-out-early-gains/article71872509.ece"
+      ],
+      [
+       "Economic Times",
+       "https://economictimes.indiatimes.com/markets/stocks/news/why-is-the-stock-market-down-today-sensex-crashes-over-1350-points-from-days-high-nifty-plunges-nearly-2-what-went-wrong-on-dalal-street/articleshow/137164309.cms"
+      ]
+     ]
+    },
+    {
+     "h": "A strong dollar hit metals",
+     "t": "Nifty Metal fell for a fourth session with the dollar near a 22-month high.",
+     "src": [
+      [
+       "Moneycontrol",
+       "https://www.moneycontrol.com/news/business/markets/nifty-metal-index-falls-for-4th-day-crashes-over-2-sail-nalco-lead-losses-here-s-why-14113860.html"
+      ]
+     ]
+    },
+    {
+     "h": "Foreign funds sold, domestic funds bought",
+     "t": "Foreign investors sold ₹369 crore net and domestic institutions bought ₹2,479 crore net.",
+     "src": [
+      [
+       "Financial Express",
+       "https://www.financialexpress.com/market/fiis-offload-rs-369-cr-diis-buy-rs-2479-cr-amid-fed-amp-global-concerns-4422482/"
+      ]
+     ]
+    }
+   ]
+  }
+ },
+ "stocks": {
+  "20261230": {
+   "PATANJALI": {
+    "t": "Doubts over its delayed share buyback; the board meets on 4 January to set revised terms.",
+    "u": "https://www.cnbctv18.com/market/patanjali-foods-share-price-sharp-fall-key-trigger-next-buyback-board-meeting-date-terms-2026-returns-20062689.htm",
+    "src": "CNBC-TV18"
+   },
+   "CUPID": {
+    "t": "Fell to its limit on the day it entered futures and options, after more than tripling in 2026.",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/rs-7650-cr-gone-cupid-shares-crash-15-after-fo-entry-is-the-200-rally-in-2026-over/articleshow/137159613.cms",
+    "src": "Economic Times"
+   },
+   "TFCILTD": {
+    "t": "Fell along with Cupid; the two are linked through a common investor.",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-breaks-heart-why-tfci-baazar-style-retail-pc-jeweller-shares-crashed-up-to-20/articleshow/137161918.cms",
+    "src": "Economic Times"
+   },
+   "KAYNES": {
+    "t": "Second day of losses after leaving the futures and options ban list.",
+    "u": "https://www.cnbctv18.com/market/kaynes-tech-share-price-fno-ban-exit-sharp-fall-2026-losses-second-straight-year-fy27-guidance-20062725.htm",
+    "src": "CNBC-TV18"
+   },
+   "RAILTEL": {
+    "t": "52-week low on heavy volume; profit growth has trailed sales growth.",
+    "u": "https://www.cnbctv18.com/market/railtel-corporation-of-india-share-price-railway-psu-sharp-fall-most-since-2024-order-book-ytd-returns-drop-from-highs-20062757.htm",
+    "src": "CNBC-TV18"
+   },
+   "LAURUSLABS": {
+    "t": "Put under long-term exchange surveillance (ASM stage 1), and profit booking after a 135% year.",
+    "u": "https://www.livemint.com/market/stock-market-news/laurus-labs-shares-crash-9-whats-driving-pharma-stock-lower-today-after-multibagger-return-of-135-in-2026-11798615613659.html",
+    "src": "Mint"
+   },
+   "DIXON": {
+    "t": "Called off its planned display joint venture with HKC.",
+    "u": "https://www.businesstoday.in/markets/stocks/story/dixon-tech-shares-plunged-14-today-heres-why-576306-2026-12-30",
+    "src": "Business Today"
+   },
+   "GOODLUCK": {
+    "t": "Board approved merging its defence and green energy arms by issuing new shares.",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/goodluck-india-shares-fall-over-5-after-board-approves-merger-of-defence-green-energy-arms/articleshow/137164969.cms",
+    "src": "Economic Times"
+   },
+   "LOTUSDEV": {
+    "t": "Broke below its recent trading range on heavy volume.",
+    "u": "https://www.livemint.com/market/stock-market-news/smallcap-realty-stock-down-24-in-6-days-despite-55-60-revenue-pat-growth-outlook-in-fy27-rs-20000-crore-project-pipeline-11798613969496.html",
+    "src": "Mint"
+   },
+   "HUBTOWN": {
+    "t": "Sixth day of falls; the company denies market rumours of enforcement action.",
+    "u": "https://www.businesstoday.in/markets/stocks/story/hubtown-shares-hit-52-week-low-stock-tumbles-54-in-six-sessions-576329-2026-12-30",
+    "src": "Business Today"
+   },
+   "FLUOROCHEM": {
+    "t": "Volume jumped, but no immediate trigger was reported.",
+    "u": "https://www.livemint.com/market/stock-market-news/gujarat-fluorochemicals-shares-jump-7-eye-biggest-single-day-gain-in-8-months-what-triggered-the-surge-11798620312399.html",
+    "src": "Mint"
+   }
+  }
+ },
+ "events": {
+  "20150824": {
+   "t": "China's market crash and slowdown fears set off a global sell-off.",
+   "u": "https://www.business-standard.com/article/markets/5-reasons-why-the-sensex-tanked-1-100-points-on-monday-115082400312_1.html",
+   "src": "Business Standard"
+  },
+  "20160211": {
+   "t": "Global growth and bank worries; European markets plunged.",
+   "u": "https://www.business-standard.com/article/markets/5-reasons-why-sensex-slipped-over-800-points-116021100564_1.html",
+   "src": "Business Standard"
+  },
+  "20160929": {
+   "t": "India announced surgical strikes across the Line of Control.",
+   "u": "https://www.business-standard.com/article/pti-stories/panic-attack-sensex-tanks-465-pts-after-surgical-strikes-116092900799_1.html",
+   "src": "Business Standard"
+  },
+  "20180202": {
+   "t": "The Budget brought back a 10% long-term capital gains tax on shares.",
+   "u": "https://www.business-standard.com/amp/article/markets/black-friday-for-d-street-sensex-nifty-post-biggest-fall-since-nov-2016-118020201602_1.html",
+   "src": "Business Standard"
+  },
+  "20200312": {
+   "t": "WHO declared Covid-19 a pandemic.",
+   "u": "https://www.tribuneindia.com/news/business/sensex-crashes-2-919-points-amid-manic-global-selloff-nifty-below-9-600-54337",
+   "src": "The Tribune"
+  },
+  "20200323": {
+   "t": "Covid-19 lockdowns began; trading halted at the 10% limit.",
+   "u": "https://www.business-standard.com/article/pti-stories/in-worst-ever-market-crash-sensex-tumbles-about-4-000-pts-as-india-goes-into-lockdown-120032301168_1.html",
+   "src": "Business Standard"
+  },
+  "20210412": {
+   "t": "Record cases in the second Covid wave; Maharashtra weighed a lockdown.",
+   "u": "https://www.tribuneindia.com/news/business/covid-surge-lockdown-fear-spook-markets-238440",
+   "src": "The Tribune"
+  },
+  "20220124": {
+   "t": "Russia–Ukraine tension and worry before a Fed meeting.",
+   "u": "https://www.equitymaster.com/indian-share-markets/1/24/2022/5-Reasons-Why-Sensex-Crashed-1546-Points-Today",
+   "src": "Equitymaster"
+  },
+  "20220214": {
+   "t": "Fear of a Russian invasion of Ukraine; crude near $95.",
+   "u": "https://www.business-standard.com/amp/article/markets/indices-slump-3-as-fears-on-ukraine-grow-india-vix-index-jumps-23-122021500051_1.html",
+   "src": "Business Standard"
+  },
+  "20220224": {
+   "t": "Russia invaded Ukraine; Brent went to $105.",
+   "u": "https://www.businesstoday.in/markets/stocks/story/sensex-tanks-2700-points-nifty-ends-below-16250-russia-invades-ukraine-323792-2022-02-24",
+   "src": "Business Today"
+  },
+  "20221223": {
+   "t": "Covid surge in China and fear of more Fed tightening.",
+   "u": "https://www.business-standard.com/amp/article/markets/sensex-tumbles-over-950-points-top-5-factors-behind-friday-s-market-crash-122122300712_1.html",
+   "src": "Business Standard"
+  },
+  "20240313": {
+   "t": "Sebi warned of froth in small and mid caps; fund stress tests were due.",
+   "u": "https://www.business-standard.com/amp/markets/news/small-midcap-stocks-sink-further-to-log-their-biggest-fall-in-two-years-124031300939_1.html",
+   "src": "Business Standard"
+  },
+  "20240604": {
+   "t": "Election count showed the BJP short of a majority on its own.",
+   "u": "https://theprint.in/economy/sensex-closes-nearly-4400-points-down-on-counting-day-with-bjp-falling-short-of-272-seat-mark/2116322",
+   "src": "ThePrint"
+  },
+  "20241022": {
+   "t": "Heavy foreign selling and weak quarterly results.",
+   "u": "https://www.business-standard.com/amp/markets/news/markets-log-worst-1-day-fall-in-3-weeks-amid-fpi-exit-sensex-down-931-pts-124102200998_1.html",
+   "src": "Business Standard"
+  },
+  "20250113": {
+   "t": "Record-low rupee, crude above $80 and foreign selling.",
+   "u": "https://www.business-standard.com/amp/markets/news/sensex-sheds-1-4-amid-heavy-fpi-selling-nifty-settles-at-23-086-125011301207_1.html",
+   "src": "Business Standard"
+  },
+  "20250211": {
+   "t": "US announced a 25% tariff on steel and aluminium.",
+   "u": "https://www.business-standard.com/amp/markets/stock-market-news/stocks-tumble-on-global-trade-war-concerns-125021101811_1.html",
+   "src": "Business Standard"
+  },
+  "20250407": {
+   "t": "US reciprocal tariffs raised fear of a trade war and recession.",
+   "u": "https://www.business-standard.com/amp/markets/news/sensex-posts-worst-fall-in-10-months-tanks-2-226-pts-on-trump-tariff-woes-125040700713_1.html",
+   "src": "Business Standard"
+  },
+  "20250415": {
+   "t": "US paused tariffs and exempted electronics.",
+   "u": "https://www.business-standard.com/amp/markets/stock-market-news/sensex-nifty-erase-losses-from-reciprocal-tariffs-imposed-by-us-on-april-2-125041501023_1.html",
+   "src": "Business Standard"
+  },
+  "20250512": {
+   "t": "India–Pakistan ceasefire and a US–China tariff truce.",
+   "u": "https://www.business-standard.com/markets/news/sensex-nifty-log-best-day-in-4-yrs-on-india-pak-truce-us-china-trade-deal-125051200707_1.html",
+   "src": "Business Standard"
+  },
+  "20260323": {
+   "t": "The West Asia war entered its fourth week.",
+   "u": "https://www.business-standard.com/markets/news/stock-market-crash-today-reasons-sensex-nifty-50-dive-over-2-intraday-7-trn-wiped-out-126032300181_1.html",
+   "src": "Business Standard"
+  },
+  "20260401": {
+   "t": "Hopes that the Iran war was close to ending.",
+   "u": "https://www.businesstoday.in/markets/stocks/story/sensex-nifty-rally-why-stock-market-is-rising-today-what-analysts-say-523437-2026-04-01",
+   "src": "Business Today"
+  },
+  "20260408": {
+   "t": "US–Iran ceasefire; crude fell about 14%.",
+   "u": "https://www.business-standard.com/markets/news/truce-lifts-sensex-biggest-jump-five-years-126040801221_1.html",
+   "src": "Business Standard"
+  },
+  "20260415": {
+   "t": "Hopes of a second round of US–Iran talks.",
+   "u": "https://www.zeebiz.com/markets/stocks/news-why-stock-market-is-rising-today-key-reasons-behind-sensex-nifty-rally-393699",
+   "src": "Zee Business"
+  }
+ }
+}
