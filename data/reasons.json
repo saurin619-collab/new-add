@@ -52,6 +52,45 @@
      ]
     }
    ]
+  },
+  "20261231": {
+   "title": "Why the market rose on 31 December",
+   "points": [
+    {
+     "h": "Copper jumped and lifted metals",
+     "t": "Copper rose more than 10% in London after the US announced import tariffs on refined copper. Nifty Metal gained 2.17%, the most of any main sector index.",
+     "src": [
+      [
+       "Moneycontrol",
+       "https://www.moneycontrol.com/news/business/markets/sensex-rebounds-350-points-from-day-s-low-nifty-near-25-150-3-key-reasons-behind-markets-paring-losses-14114482.html"
+      ],
+      [
+       "Zee Business",
+       "https://www.zeebiz.com/market-news/news-closing-bell-sensex-jumps-703-points-nifty-reclaims-25300-on-2026s-last-trading-day-407955"
+      ]
+     ]
+    },
+    {
+     "h": "Bargain buying after two falling days",
+     "t": "Buyers stepped in at lower prices after an early dip, and the Nifty recovered from below 25,050.",
+     "src": [
+      [
+       "Moneycontrol",
+       "https://www.moneycontrol.com/news/business/markets/sensex-rebounds-350-points-from-day-s-low-nifty-near-25-150-3-key-reasons-behind-markets-paring-losses-14114482.html"
+      ]
+     ]
+    },
+    {
+     "h": "Banks, realty and IT joined in",
+     "t": "Kotak Mahindra Bank, HDFC Bank, TCS and Reliance were among the large gainers, while pharma fell.",
+     "src": [
+      [
+       "Economic Times",
+       "https://economictimes.indiatimes.com/markets/stocks/news/d-st-rebounds-on-final-day-of-2026-sensex-jumps-700-points-nifty-above-25300-but-both-end-year-in-red-what-lies-ahead-in-2027/articleshow/137196445.cms"
+      ]
+     ]
+    }
+   ]
   }
  },
  "stocks": {
@@ -115,6 +154,43 @@
     "t": "Hit its 10% limit along with Cupid, which held more than a tenth of the company.",
     "u": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-breaks-heart-why-tfci-baazar-style-retail-pc-jeweller-shares-crashed-up-to-20/articleshow/137161918.cms",
     "src": "Economic Times"
+   }
+  },
+  "20261231": {
+   "CUPID": {
+    "t": "Kept falling after its futures and options debut the day before; no fresh company news was found to explain it.",
+    "u": "https://www.businesstoday.in/markets/stocks/story/cupid-shares-extend-sharp-decline-hit-15-lower-circuit-rs17326-crore-m-cap-wiped-out-in-two-days-576535-2026-12-31",
+    "src": "Business Today"
+   },
+   "TFCILTD": {
+    "t": "Hit its 20% limit again along with Cupid, whose promoter is linked to the company.",
+    "u": "https://www.businesstoday.in/markets/stocks/story/tfci-baazar-style-retail-shares-slide-further-what-is-their-cupid-connection-576544-2026-12-31",
+    "src": "Business Today"
+   },
+   "STYLEBAAZA": {
+    "t": "Hit its 10% limit for a second day; Cupid held more than a tenth of the company.",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-crash-rattles-tfci-pc-jeweller-v2-retail-and-baazar-style-as-stocks-tumble-up-to-37-in-2-days-whats-the-halwasiya-link/articleshow/137189244.cms",
+    "src": "Economic Times"
+   },
+   "UJINPHARMA": {
+    "t": "Fell despite strong quarterly growth; the report suggests profit booking after a jump of about 20% the day before.",
+    "u": "https://www.moneycontrol.com/news/business/markets/ujin-pharma-shares-crash-10-after-september-quarter-results-14114318.html",
+    "src": "Moneycontrol"
+   },
+   "JSLL": {
+    "t": "Rebounded after four falling days as the promoter kept buying shares in the open market.",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/jeena-sikho-lifecare-shares-hit-20-upper-circuit-after-recent-crash-what-triggered-the-u-turn/articleshow/137195823.cms",
+    "src": "Economic Times"
+   },
+   "DBL": {
+    "t": "Rose on heavy volume; the report points to a record order book and new project wins.",
+    "u": "https://www.livemint.com/market/stock-market-news/dilip-buildcon-shares-rally-nearly-14-in-their-biggest-1-day-jump-since-feb-on-heavy-volumes-but-snap-a-3-year-rally-11798711778947.html",
+    "src": "Mint"
+   },
+   "PATANJALI": {
+    "t": "Recovered part of the previous day's 23% fall, which came from worries over its share buyback.",
+    "u": "https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html",
+    "src": "Mint"
    }
   }
  },
