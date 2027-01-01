@@ -91,6 +91,51 @@
      ]
     }
    ]
+  },
+  "20270101": {
+   "title": "Why the market fell on 1 January",
+   "points": [
+    {
+     "h": "Oil jumped on Iran war worries",
+     "t": "Brent crude climbed about 7% to above $90 a barrel as US-Iran tension rose, and the market opened lower.",
+     "src": [
+      [
+       "Moneycontrol",
+       "https://www.moneycontrol.com/news/business/markets/sensex-falls-350-pts-nifty-below-25-200-rising-crude-oil-prices-among-key-factors-behind-market-decline-14114852.html"
+      ]
+     ]
+    },
+    {
+     "h": "IT, state-run banks and realty dragged",
+     "t": "Selling in these sectors pulled the Nifty down 0.14% in the first session of 2027.",
+     "src": [
+      [
+       "Zee Business",
+       "https://www.zeebiz.com/market-news/news-closing-bell-sensex-nifty-fail-to-cheer-new-year-it-psu-bank-and-realty-stocks-drag-408026"
+      ]
+     ]
+    },
+    {
+     "h": "Auto stocks softened the fall",
+     "t": "Nifty Auto was up about 1% during the day, which helped the market recover much of its early loss.",
+     "src": [
+      [
+       "BusinessLine",
+       "https://www.thehindubusinessline.com/markets/sensex-nifty-erase-early-losses-as-auto-stocks-gain/article71879534.ece"
+      ]
+     ]
+    },
+    {
+     "h": "Foreign and domestic funds both sold",
+     "t": "Together they withdrew nearly ₹1,900 crore, after both had bought the day before.",
+     "src": [
+      [
+       "CNBC-TV18",
+       "https://www.cnbctv18.com/market/fiis-diis-start-2027-as-net-sellers-withdraw-nearly-%25e2%2582%25b91900-crore-20064270.htm"
+      ]
+     ]
+    }
+   ]
   }
  },
  "stocks": {
@@ -191,6 +236,48 @@
     "t": "Recovered part of the previous day's 23% fall, which came from worries over its share buyback.",
     "u": "https://www.livemint.com/market/patanjali-foods-share-price-today-jumps-8-after-brutal-23-single-day-fall-stock-down-38-in-month-what-went-wrong-11798708433655.html",
     "src": "Mint"
+   }
+  },
+  "20270101": {
+   "TFCILTD": {
+    "t": "Third day of falls along with Cupid; the two share a common investor.",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/cupid-effect-halwasiya-backed-tfci-bazaar-style-v2-retail-other-stocks-crash-up-to-42-in-just-3-days/articleshow/137216574.cms",
+    "src": "Economic Times"
+   },
+   "DELHIVERY": {
+    "t": "Kotak flagged that Meesho, a major customer, is moving more deliveries in-house.",
+    "u": "https://www.cnbctv18.com/market/delhivery-shadowfax-technologies-share-price-why-are-the-stocks-falling-on-friday-kotak-transportation-meesho-changes-insourcing-logistics-20064034.htm",
+    "src": "CNBC-TV18"
+   },
+   "SHADOWFAX": {
+    "t": "Kotak cut its rating to Reduce after the recent run-up, and flagged Meesho's shift to in-house delivery.",
+    "u": "https://www.cnbctv18.com/market/delhivery-shadowfax-technologies-share-price-why-are-the-stocks-falling-on-friday-kotak-transportation-meesho-changes-insourcing-logistics-20064034.htm",
+    "src": "CNBC-TV18"
+   },
+   "SWIGGY": {
+    "t": "Rival Zepto raised ₹444 crore before its planned IPO, which points to tougher competition in quick delivery.",
+    "u": "https://www.moneycontrol.com/news/business/markets/swiggy-shares-tumble-8-as-zepto-raises-rs-444-crore-in-pre-ipo-round-here-s-why-14114965.html",
+    "src": "Moneycontrol"
+   },
+   "UJINPHARMA": {
+    "t": "Recovered from the previous day's fall after strong September-quarter results, its first since listing.",
+    "u": "https://economictimes.indiatimes.com/markets/stocks/news/newly-listed-ujin-pharma-shares-rally-15-to-hit-new-high-after-a-steep-crash-whats-driving-the-surge/articleshow/137220604.cms",
+    "src": "Economic Times"
+   },
+   "KALAMANDIR": {
+    "t": "December-quarter turnover rose 42% to ₹586 crore.",
+    "u": "https://www.business-standard.com/markets/news/sai-silks-shares-soar-over-15-as-q3-fy27-turnover-jumps-42-to-586-crore-127010100464_1.html",
+    "src": "Business Standard"
+   },
+   "WAAREERTL": {
+    "t": "Reports said the government may launch a second phase of its rooftop solar scheme.",
+    "u": "https://www.livemint.com/market/stock-market-news/waaree-renewable-technologies-stock-jumps-13-6-after-40-decline-in-six-months-whats-sparking-sudden-rebound-11798781620101.html",
+    "src": "Mint"
+   },
+   "BAJEL": {
+    "t": "Won a Power Grid transmission line order worth more than ₹350 crore.",
+    "u": "https://www.business-standard.com/markets/news/bajel-projects-shares-jump-over-15-on-350-crore-karnataka-order-127010100321_1.html",
+    "src": "Business Standard"
    }
   }
  },
